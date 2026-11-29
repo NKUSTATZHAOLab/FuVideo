@@ -1,0 +1,49 @@
+#!/bin/bash
+# ============================================================
+# Pre-push Hook for XXX Lab Projects
+#
+# Install: cp scripts/pre-push .git/hooks/pre-push
+# ============================================================
+
+set -e
+
+echo "============================================"
+echo "  Running pre-push checks..."
+echo "============================================"
+
+# Check 1: Black formatting
+echo ""
+echo "[1/3] Checking code formatting with Black..."
+if command -v black &> /dev/null; then
+    black --check . 2>&1
+    echo "  [PASS] Code formatting OK"
+else
+    echo "  [WARN] Black not installed — skipping"
+fi
+
+# Check 2: flake8 linting
+echo ""
+echo "[2/3] Running flake8 linting..."
+if command -v flake8 &> /dev/null; then
+    flake8 src/ tests/ 2>&1
+    echo "  [PASS] Linting OK"
+else
+    echo "  [WARN] flake8 not installed — skipping"
+fi
+
+# Check 3: pytest
+echo ""
+echo "[3/3] Running tests with pytest..."
+if command -v pytest &> /dev/null; then
+    pytest 2>&1
+    echo "  [PASS] All tests passed"
+else
+    echo "  [WARN] pytest not installed — skipping"
+fi
+
+echo ""
+echo "============================================"
+echo "  All pre-push checks passed!"
+echo "============================================"
+
+exit 0

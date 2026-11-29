@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+title: "NKUZhao Lab Research Code"
+authors:
+  - family-names: "Zhao"
+    given-names: "Weichen"
+    orcid: "https://orcid.org/0009-0005-1645-0860"
+year: 2026
+license: MIT
+url: "https://github.com/WeichenZhao1996/lab-template"
+repository-code: "https://github.com/WeichenZhao1996/lab-template"
+abstract: "Research code developed by the NKUZhao Lab at Nankai University."
+keywords:
+  - "sampling"
+  - "diffusion models"
+  - "graph neural networks"

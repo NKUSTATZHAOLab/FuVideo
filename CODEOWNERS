@@ -1,0 +1,4 @@
+# CODEOWNERS — Automatically request review from the PI on all PRs.
+# All changes to any file require review from @lab-pi-username.
+
+* @lab-pi-username
