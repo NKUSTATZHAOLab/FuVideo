@@ -1,1 +1,1 @@
-# tests package
+"""Test package for the lab template."""
