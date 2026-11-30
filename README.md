@@ -2,6 +2,10 @@
 
 > **Template Repository** — Use this repository as a starting point for all research code projects in the NKUZhao Lab.
 
+## FuVideo
+
+See the [FuVideo project](FuVideo/README.md) for setup and usage.
+
 ## Research Directions
 
 - **Sampling Methods** — Developing efficient sampling algorithms for high-dimensional data

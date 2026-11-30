@@ -24,6 +24,8 @@ dev = [
 ]
 
 [tool.black]
+# Preserve the upstream source formatting in the imported project.
+force-exclude = '^/FuVideo/'
 line-length = 100
 target-version = ['py311']
 include = '\.pyi?$'
